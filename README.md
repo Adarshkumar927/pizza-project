@@ -46,3 +46,12 @@ SQL | Relational Database Management | Database Schema Design | Data Analysis | 
 This project strengthened my ability to work with relational databases, write structured SQL queries, analyze transactional datasets, and approach business problems using data-driven thinking.
 
 It also helped me understand how SQL can be used to uncover valuable insights that support business performance evaluation and decision-making.
+
+
+<img width="1348" height="617" alt="Screenshot 2026-12-29 132201" src="https://github.com/user-attachments/assets/69392b93-3574-4a3b-a061-fe9b57f4fcda" />
+<img width="1372" height="613" alt="Screenshot 2026-12-29 132118" src="https://github.com/user-attachments/assets/96bd8421-d6c2-4265-bed9-01579e06c779" />
+<img width="1122" height="578" alt="Screenshot 2026-12-29 132040" src="https://github.com/user-attachments/assets/8a99ac3d-14aa-48d6-a177-c59f857cab1a" />
+<img width="543" height="532" alt="Screenshot 2026-12-29 131603" src="https://github.com/user-attachments/assets/a9aa7b9a-fc6f-4293-af29-609f9ee9a233" />
+<img width="511" height="546" alt="Screenshot 2026-12-29 131543" src="https://github.com/user-attachments/assets/5faa39c7-b2cb-42a7-8a17-78e7a9afd90b" />
+<img width="715" height="587" alt="Screenshot 2026-12-29 131000" src="https://github.com/user-attachments/assets/e9b64d63-add1-43f3-8ac1-f15c82db13d9" />
+
